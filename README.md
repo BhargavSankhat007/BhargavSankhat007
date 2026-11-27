@@ -54,17 +54,7 @@
 - Implemented CRUD operations using PHP and MySQL.
 - Technologies: HTML, CSS, JavaScript, PHP, MySQL.
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BhargavSankhat007&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhargavSankhat007&theme=tokyonight" />
-</p>
 
 ---
 
